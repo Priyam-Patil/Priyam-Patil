@@ -1,4 +1,3 @@
-# 💫 About Me:
 # 💫 About Me<br><br>Hi 👋, I'm **Priyam Patil**<br><br>🎓 Information Science Engineering student at **KLS Gogte Institute of Technology, Belagavi**<br><br>💻 Passionate about **Java, Full-Stack Development, and Problem Solving**<br><br>🚀 Currently building scalable web applications and strengthening my Data Structures & Algorithms skills.<br><br>- 🔭 Currently working on **Full-Stack Web Applications**<br>- 🌱 Learning **DSA, Next.js, Node.js, System Design & Backend Development**<br>- 👯 Open to collaborating on **Open Source and Full-Stack Projects**<br>- 💬 Ask me about **Java, React.js, Node.js, MongoDB, Next.js, and Web Development**<br>- ⚡ Fun fact: I enjoy turning ideas into real-world applications and continuously improving my coding skills.
 
 
