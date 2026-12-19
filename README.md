@@ -2,7 +2,7 @@
 <!-- ==================== PROFILE HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:818CF8,100:A78BFA&height=230&section=header&text=Priyam%20Patil&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=17&descAlignY=60" alt="Priyam Patil" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:C084FC&height=240&section=header&text=Priyam%20Patil&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=17&descAlignY=60" alt="Priyam Patil" />
 </p>
 
 <h2 align="center">👋 Welcome to My Developer Profile</h2>
@@ -12,29 +12,21 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/priyam-patil-561b6b330">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:patilpriyam03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://leetcode.com/u/pmLeetX03/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
+  <a href="https://linkedin.com/in/priyam-patil-561b6b330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:patilpriyam03@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/pmLeetX03/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://github.com/Priyam-Patil?tab=repositories"><img src="https://img.shields.io/badge/Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== ABOUT ME ==================== -->
 
 ## 👨‍💻 About Me
 
-I'm an Information Science & Engineering student passionate about software engineering, full-stack development, and algorithmic problem-solving. I enjoy transforming ideas into practical applications by combining modern technologies, AI integrations, and data-driven insights.
+I'm an Information Science & Engineering student passionate about software engineering, full-stack development, and algorithmic problem-solving. I enjoy building practical software solutions by combining modern technologies, AI integrations, and data-driven insights.
 
 - 🎓 Pursuing B.E. in Information Science & Engineering at KLS Gogte Institute of Technology.
 - 💻 Hands-on experience in Full Stack Development and Data Analytics.
@@ -52,7 +44,7 @@ I'm an Information Science & Engineering student passionate about software engin
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== TECHNICAL SKILLS ==================== -->
@@ -119,7 +111,7 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== INTERNSHIP EXPERIENCE ==================== -->
@@ -132,7 +124,7 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Duration](https://img.shields.io/badge/Nov_2026--Dec_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
 
-- Developed interactive analytics applications using Python and Streamlit.
+- Developed interactive data analytics applications using Python and Streamlit.
 - Performed data cleaning, preprocessing, exploratory data analysis, and visualization.
 - Implemented sales analytics and market basket analysis workflows.
 - Transformed transactional datasets into actionable business insights.
@@ -174,7 +166,7 @@ I'm an Information Science & Engineering student passionate about software engin
 [![InsiderJobs](https://img.shields.io/badge/02-InsiderJobs-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
@@ -193,7 +185,7 @@ I'm an Information Science & Engineering student passionate about software engin
 #### 01. 💰 AI Personal Finance Tracker
 
 ![Category](https://img.shields.io/badge/Domain-FinTech-0284C7?style=flat-square)
-![Type](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
 A comprehensive AI-powered personal finance management platform designed to simplify financial tracking, budgeting, and automated financial reporting.
@@ -277,7 +269,7 @@ A full-stack recruitment platform connecting job seekers and recruiters through 
 ![Express.js](https://img.shields.io/badge/Express.js-E2E8F0?style=flat-square&logo=express&logoColor=0F172A)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
@@ -292,7 +284,7 @@ A full-stack recruitment platform connecting job seekers and recruiters through 
 ![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-Powered-0284C7?style=flat-square&logo=googlegemini&logoColor=white)
 
-An AI-powered interview preparation marketplace that connects candidates with interviewers and provides intelligent interview practice experiences.
+An AI-powered interview preparation marketplace that connects candidates with interviewers and provides AI-assisted interview practice.
 
 **✨ Key Features**
 
@@ -316,7 +308,7 @@ An AI-powered interview preparation marketplace that connects candidates with in
 [![Live Demo](https://img.shields.io/badge/Launch_Application-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 ### 📊 Data Analytics Projects
@@ -328,7 +320,7 @@ An AI-powered interview preparation marketplace that connects candidates with in
 ![Category](https://img.shields.io/badge/Domain-Business_Intelligence-0284C7?style=flat-square)
 ![Analytics](https://img.shields.io/badge/Analytics-Sales_Performance-0891B2?style=flat-square)
 
-An interactive sales analytics platform that transforms raw sales data into meaningful insights through analytical dashboards, performance metrics, and data visualization.
+An interactive sales analytics platform that transforms raw sales data into meaningful business insights through analytical dashboards, performance metrics, and data visualization.
 
 **✨ Key Features**
 
@@ -386,7 +378,7 @@ An interactive market basket analytics platform designed to discover product ass
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== PROBLEM SOLVING ==================== -->
@@ -421,7 +413,7 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== EDUCATION ==================== -->
@@ -433,11 +425,11 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 **KLS Gogte Institute of Technology, Belagavi**  
 Visvesvaraya Technological University (VTU)
 
-![Duration](https://img.shields.io/badge/Academic_Year-2023--2027-6366F1?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![Duration](https://img.shields.io/badge/Academic_Years-2023--2027-6366F1?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-059669?style=for-the-badge&logo=googlescholar&logoColor=white)
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== CERTIFICATIONS ==================== -->
@@ -448,65 +440,71 @@ Visvesvaraya Technological University (VTU)
   <img src="https://img.shields.io/badge/Professional_Certifications-06-6366F1?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Professional Certifications" />
 </p>
 
+<div align="center">
 <table>
   <tr>
-    <td align="center" width="50%">
-      <h3>💻 Data Structures & Algorithms</h3>
-      <img src="https://img.shields.io/badge/Apna_College-F97316?style=for-the-badge" alt="Apna College" />
-      <br><br>
-      <b>Data Structures & Algorithms in Java</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
+    <td align="center" width="33%">
+      <b>💻 DSA in Java</b>
+      <br>
+      <img src="https://img.shields.io/badge/Apna_College-F97316?style=flat-square" alt="Apna College" />
+      <br>
+      <sub>Data Structures & Algorithms</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2026-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2026" />
     </td>
-    <td align="center" width="50%">
-      <h3>🗄️ Database Programming</h3>
-      <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
-      <br><br>
-      <b>Advanced SQL</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
+    <td align="center" width="33%">
+      <b>🗄️ Advanced SQL</b>
+      <br>
+      <img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank" />
+      <br>
+      <sub>Database Programming</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2026-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2026" />
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🖥️ Human Computer Interaction</h3>
-      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
-      <br><br>
-      <b>Human Computer Interaction</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
-    </td>
-    <td align="center" width="50%">
-      <h3>☁️ Cloud Computing</h3>
-      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
-      <br><br>
-      <b>Cloud Computing</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2025-818CF8?style=flat-square" alt="2025" />
+    <td align="center" width="33%">
+      <b>🐍 Python Bootcamp</b>
+      <br>
+      <img src="https://img.shields.io/badge/Code_With_Harry-8B5CF6?style=flat-square" alt="Code With Harry" />
+      <br>
+      <sub>Python Programming</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2025-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2025" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <h3>🌱 Sustainable Technology</h3>
-      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
-      <br><br>
-      <b>Sustainable Transportation Systems</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
+    <td align="center" width="33%">
+      <b>🖥️ Human-Computer Interaction</b>
+      <br>
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=flat-square&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <br>
+      <sub>Human-Computer Interaction</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2026-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2026" />
     </td>
-    <td align="center" width="50%">
-      <h3>🐍 Python Programming</h3>
-      <img src="https://img.shields.io/badge/Code_With_Harry-8B5CF6?style=for-the-badge" alt="Code With Harry" />
-      <br><br>
-      <b>Python Bootcamp</b>
-      <br><br>
-      <img src="https://img.shields.io/badge/Year-2025-818CF8?style=flat-square" alt="2025" />
+    <td align="center" width="33%">
+      <b>☁️ Cloud Computing</b>
+      <br>
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=flat-square&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <br>
+      <sub>Cloud Technology</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2025-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2025" />
+    </td>
+    <td align="center" width="33%">
+      <b>🌱 Sustainable Technology</b>
+      <br>
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=flat-square&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <br>
+      <sub>Sustainable Transportation Systems</sub>
+      <br>
+      <img src="https://img.shields.io/badge/2026-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2026" />
     </td>
   </tr>
 </table>
+</div>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== COMMUNITY ==================== -->
@@ -521,72 +519,36 @@ Visvesvaraya Technological University (VTU)
 ![Duration](https://img.shields.io/badge/Nov_2023--Present-6366F1?style=for-the-badge)
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
-</p>
-
-<!-- ==================== GITHUB ACTIVITY ==================== -->
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/Priyam-Patil">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Priyam-Patil&show_icons=true&hide_rank=true&bg_color=F5F7FF&title_color=6366F1&text_color=334155&icon_color=818CF8&border_color=C7D2FE&border_radius=15" alt="GitHub Statistics" />
-  </a>
-  <a href="https://github.com/Priyam-Patil">
-    <img width="48%" src="https://streak-stats.demolab.com?user=Priyam-Patil&background=F5F7FF&border=C7D2FE&stroke=C7D2FE&ring=818CF8&fire=A78BFA&currStreakNum=334155&sideNums=334155&currStreakLabel=6366F1&sideLabels=6366F1&dates=64748B&border_radius=15" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyam-Patil&layout=compact&bg_color=F5F7FF&title_color=6366F1&text_color=334155&border_color=C7D2FE&border_radius=15&langs_count=6" alt="Repository Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Priyam-Patil">
-    <img src="https://img.shields.io/badge/View_Contribution_Activity-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Activity" />
-  </a>
-  <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Repositories-818CF8?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
-  </a>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== CONNECT ==================== -->
 
 ## 🌐 Let's Connect
 
-I'm open to professional opportunities, meaningful collaborations, and connecting with individuals who share a passion for technology and innovation.
+I'm open to professional opportunities, meaningful collaborations, and connecting with developers and technology professionals.
 
 <p align="center">
-  <a href="https://linkedin.com/in/priyam-patil-561b6b330">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:patilpriyam03@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by Email" />
-  </a>
-  <a href="https://github.com/Priyam-Patil">
-    <img src="https://img.shields.io/badge/GitHub-Follow-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-  </a>
-  <a href="https://leetcode.com/u/pmLeetX03/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
-  </a>
+  <a href="https://linkedin.com/in/priyam-patil-561b6b330"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:patilpriyam03@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by Email" /></a>
+  <a href="https://github.com/Priyam-Patil"><img src="https://img.shields.io/badge/GitHub-Follow-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+  <a href="https://leetcode.com/u/pmLeetX03/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
 </p>
 
 <!-- ==================== FOOTER ==================== -->
 
 <p align="center">
-  <b>💡 Driven by curiosity. Inspired by innovation. Committed to continuous growth.</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1500&color=818CF8&center=true&vCenter=true&width=650&lines=Learn+with+Curiosity;Build+with+Purpose;Grow+with+Consistency" alt="Developer Philosophy" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:818CF8,100:A78BFA&height=130&section=footer" alt="Profile Footer" />
+  <b>✨ Driven by curiosity. Inspired by innovation. Committed to continuous growth.</b>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:C084FC&height=130&section=footer" alt="Profile Footer" />
 </p>
