@@ -2,13 +2,13 @@
 <!-- ==================== PROFILE HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=220&section=header&text=Priyam%20Patil&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=17&descAlignY=60" alt="Priyam Patil" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:818CF8,100:A78BFA&height=230&section=header&text=Priyam%20Patil&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=17&descAlignY=60" alt="Priyam Patil" />
 </p>
 
 <h2 align="center">👋 Welcome to My Developer Profile</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Java+%7C+DSA+%7C+SQL;Data+Analytics+Enthusiast;Turning+Ideas+into+Applications" alt="Developer Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Java+%7C+DSA+%7C+SQL;Data+Analytics+Enthusiast;Turning+Ideas+into+Applications" alt="Developer Introduction" />
 </p>
 
 <p align="center">
@@ -22,11 +22,13 @@
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== ABOUT ME ==================== -->
 
@@ -43,7 +45,15 @@ I'm an Information Science & Engineering student passionate about software engin
 - 🌱 Committed to continuous learning and technical growth.
 - 🤝 Open to Software Engineering and Software Development opportunities.
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software_Engineering-6366F1?style=for-the-badge" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Passion-Problem_Solving-0D9488?style=for-the-badge" alt="Problem Solving" />
+  <img src="https://img.shields.io/badge/Mindset-Continuous_Learning-8B5CF6?style=for-the-badge" alt="Continuous Learning" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== TECHNICAL SKILLS ==================== -->
 
@@ -54,23 +64,23 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-0284C7?style=for-the-badge)
 
 ### 🎨 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-E0F2FE?style=for-the-badge&logo=react&logoColor=0284C7)
+![Next.js](https://img.shields.io/badge/Next.js-E2E8F0?style=for-the-badge&logo=nextdotjs&logoColor=0F172A)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### ⚙️ Backend Development
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-E2E8F0?style=for-the-badge&logo=express&logoColor=0F172A)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0D9488?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![EJS](https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&logo=ejs&logoColor=white)
 
 ### 🗄️ Databases & ORM
@@ -78,13 +88,13 @@ I'm an Information Science & Engineering student passionate about software engin
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-E0E7FF?style=for-the-badge&logo=prisma&logoColor=4338CA)
 
 ### 📊 Data Analytics & Visualization
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
@@ -92,23 +102,25 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Inngest](https://img.shields.io/badge/Inngest-6366F1?style=for-the-badge)
-![Arcjet](https://img.shields.io/badge/Arcjet-181717?style=for-the-badge)
+![Arcjet](https://img.shields.io/badge/Arcjet-64748B?style=for-the-badge)
 ![Stream](https://img.shields.io/badge/Stream-005FFF?style=for-the-badge)
-![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-E2E8F0?style=for-the-badge&logo=resend&logoColor=0F172A)
 
 ### 🔧 Developer Tools & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-E2E8F0?style=for-the-badge&logo=vercel&logoColor=0F172A)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== INTERNSHIP EXPERIENCE ==================== -->
 
@@ -116,9 +128,9 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ### 📊 Data Analyst Intern — Codec Technologies
 
-![Company](https://img.shields.io/badge/Codec-Technologies-2563EB?style=flat-square)
-![Duration](https://img.shields.io/badge/Nov_2026--Dec_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+![Company](https://img.shields.io/badge/Codec-Technologies-6366F1?style=flat-square)
+![Duration](https://img.shields.io/badge/Nov_2026--Dec_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
 
 - Developed interactive analytics applications using Python and Streamlit.
 - Performed data cleaning, preprocessing, exploratory data analysis, and visualization.
@@ -130,22 +142,26 @@ I'm an Information Science & Engineering student passionate about software engin
 [![SaleIQ](https://img.shields.io/badge/01-SaleIQ-0284C7?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
 [![BasketIQ](https://img.shields.io/badge/02-BasketIQ-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
 
+---
+
 ### 🌐 Full Stack Development Intern — Cognifyz Technologies
 
-![Company](https://img.shields.io/badge/Cognifyz-Technologies-7C3AED?style=flat-square)
-![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+![Company](https://img.shields.io/badge/Cognifyz-Technologies-8B5CF6?style=flat-square)
+![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
 
 - Developed and tested five web development projects.
 - Implemented responsive interfaces, form validation, and server-side rendering.
 - Built RESTful APIs and CRUD operations using Node.js and Express.js.
 - Worked with HTML, CSS, JavaScript, Bootstrap, and EJS.
 
+---
+
 ### 💻 Full Stack Development Intern (MERN) — Codec Technologies
 
-![Company](https://img.shields.io/badge/Codec-Technologies-2563EB?style=flat-square)
-![Duration](https://img.shields.io/badge/Sep_2026--Nov_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+![Company](https://img.shields.io/badge/Codec-Technologies-6366F1?style=flat-square)
+![Duration](https://img.shields.io/badge/Sep_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
 
 - Developed and deployed full-stack web applications using the MERN stack.
 - Implemented RESTful APIs, secure authentication, and responsive interfaces.
@@ -154,23 +170,30 @@ I'm an Information Science & Engineering student passionate about software engin
 
 **🚀 Internship Projects**
 
-[![BlogAI](https://img.shields.io/badge/01-BlogAI-9333EA?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
+[![BlogAI](https://img.shields.io/badge/01-BlogAI-8B5CF6?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
 [![InsiderJobs](https://img.shields.io/badge/02-InsiderJobs-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Full_Stack_Projects-04-6366F1?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Projects" />
+  <img src="https://img.shields.io/badge/Data_Analytics_Projects-02-0D9488?style=for-the-badge&logo=python&logoColor=white" alt="Data Analytics Projects" />
+</p>
+
 ### 🌐 Full Stack Development Projects
 
 <!-- PROJECT 01 -->
 
-### 01. 💰 AI Personal Finance Tracker
+#### 01. 💰 AI Personal Finance Tracker
 
-![Category](https://img.shields.io/badge/Domain-FinTech-2563EB?style=flat-square)
-![Type](https://img.shields.io/badge/Architecture-Full_Stack-7C3AED?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-FinTech-0284C7?style=flat-square)
+![Type](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
 A comprehensive AI-powered personal finance management platform designed to simplify financial tracking, budgeting, and automated financial reporting.
@@ -185,28 +208,28 @@ A comprehensive AI-powered personal finance management platform designed to simp
 
 **🛠️ Technology Stack**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-E2E8F0?style=flat-square&logo=nextdotjs&logoColor=0F172A)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-E0E7FF?style=flat-square&logo=prisma&logoColor=4338CA)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Inngest](https://img.shields.io/badge/Inngest-6366F1?style=flat-square)
-![Arcjet](https://img.shields.io/badge/Arcjet-181717?style=flat-square)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square)
+![Arcjet](https://img.shields.io/badge/Arcjet-64748B?style=flat-square)
+![Resend](https://img.shields.io/badge/Resend-E2E8F0?style=flat-square&logo=resend&logoColor=0F172A)
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-finance-tracker-murex-phi.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/personal-finance-tracker)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/personal-finance-tracker)
 
 ---
 
 <!-- PROJECT 02 -->
 
-### 02. ✍️ BlogAI — AI Blogging Platform
+#### 02. ✍️ BlogAI — AI Blogging Platform
 
-![Category](https://img.shields.io/badge/Domain-Content_Creation-9333EA?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Content_Creation-8B5CF6?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-MERN_Stack-059669?style=flat-square)
-![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-6366F1?style=flat-square)
 
 A modern full-stack blogging platform that combines AI-assisted content creation with an intuitive blog publishing and management experience.
 
@@ -220,22 +243,22 @@ A modern full-stack blogging platform that combines AI-assisted content creation
 
 **🛠️ Technology Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-E0F2FE?style=flat-square&logo=react&logoColor=0284C7)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-E2E8F0?style=flat-square&logo=express&logoColor=0F172A)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![AI Integration](https://img.shields.io/badge/AI_Integration-8B5CF6?style=flat-square)
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-9333EA?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
+[![Live Demo](https://img.shields.io/badge/Launch_Application-8B5CF6?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
 
 ---
 
 <!-- PROJECT 03 -->
 
-### 03. 💼 InsiderJobs — Full Stack Job Portal
+#### 03. 💼 InsiderJobs — Full Stack Job Portal
 
 ![Category](https://img.shields.io/badge/Domain-Recruitment-059669?style=flat-square)
-![Architecture](https://img.shields.io/badge/Architecture-MERN_Stack-2563EB?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-MERN_Stack-6366F1?style=flat-square)
 
 A full-stack recruitment platform connecting job seekers and recruiters through a streamlined job discovery, application, and hiring experience.
 
@@ -249,12 +272,12 @@ A full-stack recruitment platform connecting job seekers and recruiters through 
 
 **🛠️ Technology Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-E0F2FE?style=flat-square&logo=react&logoColor=0284C7)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-E2E8F0?style=flat-square&logo=express&logoColor=0F172A)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
@@ -263,11 +286,11 @@ A full-stack recruitment platform connecting job seekers and recruiters through 
 
 <!-- PROJECT 04 -->
 
-### 04. 🎯 PrepIQ — AI Interview Marketplace
+#### 04. 🎯 PrepIQ — AI Interview Marketplace
 
-![Category](https://img.shields.io/badge/Domain-EdTech-7C3AED?style=flat-square)
-![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-2563EB?style=flat-square)
-![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
+![Category](https://img.shields.io/badge/Domain-EdTech-8B5CF6?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-0284C7?style=flat-square&logo=googlegemini&logoColor=white)
 
 An AI-powered interview preparation marketplace that connects candidates with interviewers and provides intelligent interview practice experiences.
 
@@ -281,24 +304,26 @@ An AI-powered interview preparation marketplace that connects candidates with in
 
 **🛠️ Technology Stack**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-E2E8F0?style=flat-square&logo=nextdotjs&logoColor=0F172A)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-E0E7FF?style=flat-square&logo=prisma&logoColor=4338CA)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat-square)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=flat-square&logo=razorpay&logoColor=white)
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Launch_Application-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 ### 📊 Data Analytics Projects
 
 <!-- PROJECT 05 -->
 
-### 05. 📈 SaleIQ — Sales Analytics Platform
+#### 05. 📈 SaleIQ — Sales Analytics Platform
 
 ![Category](https://img.shields.io/badge/Domain-Business_Intelligence-0284C7?style=flat-square)
 ![Analytics](https://img.shields.io/badge/Analytics-Sales_Performance-0891B2?style=flat-square)
@@ -316,10 +341,10 @@ An interactive sales analytics platform that transforms raw sales data into mean
 **🛠️ Technology Stack**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0284C7?style=flat-square)
-![Visualization](https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square)
+![Visualization](https://img.shields.io/badge/Data_Visualization-8B5CF6?style=flat-square)
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-0284C7?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
 
@@ -327,7 +352,7 @@ An interactive sales analytics platform that transforms raw sales data into mean
 
 <!-- PROJECT 06 -->
 
-### 06. 🛒 BasketIQ — Market Basket Analysis
+#### 06. 🛒 BasketIQ — Market Basket Analysis
 
 ![Category](https://img.shields.io/badge/Domain-Retail_Analytics-0D9488?style=flat-square)
 ![Analytics](https://img.shields.io/badge/Analytics-Association_Rule_Mining-059669?style=flat-square)
@@ -345,10 +370,10 @@ An interactive market basket analytics platform designed to discover product ass
 **🛠️ Technology Stack**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Data Mining](https://img.shields.io/badge/Data_Mining-0D9488?style=flat-square)
-![Association Rules](https://img.shields.io/badge/Association_Rules-7C3AED?style=flat-square)
+![Association Rules](https://img.shields.io/badge/Association_Rules-8B5CF6?style=flat-square)
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
 
@@ -356,11 +381,13 @@ An interactive market basket analytics platform designed to discover product ass
 
 <p align="center">
   <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
+    <img src="https://img.shields.io/badge/Explore_All_My_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
   </a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== PROBLEM SOLVING ==================== -->
 
@@ -377,15 +404,25 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 
 **🎯 Focus Areas**
 
-`Arrays` `Strings` `Linked Lists` `Stacks` `Queues` `Trees` `Graphs` `Recursion` `Dynamic Programming`
+![Arrays](https://img.shields.io/badge/Arrays-0284C7?style=flat-square)
+![Strings](https://img.shields.io/badge/Strings-6366F1?style=flat-square)
+![Linked Lists](https://img.shields.io/badge/Linked_Lists-8B5CF6?style=flat-square)
+![Stacks](https://img.shields.io/badge/Stacks-0D9488?style=flat-square)
+![Queues](https://img.shields.io/badge/Queues-0284C7?style=flat-square)
+![Trees](https://img.shields.io/badge/Trees-6366F1?style=flat-square)
+![Graphs](https://img.shields.io/badge/Graphs-8B5CF6?style=flat-square)
+![Recursion](https://img.shields.io/badge/Recursion-0D9488?style=flat-square)
+![Dynamic Programming](https://img.shields.io/badge/Dynamic_Programming-0284C7?style=flat-square)
 
 <p align="center">
   <a href="https://leetcode.com/u/pmLeetX03/">
-    <img src="https://leetcard.jacoblin.cool/pmLeetX03?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
+    <img src="https://leetcard.jacoblin.cool/pmLeetX03?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
   </a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== EDUCATION ==================== -->
 
@@ -396,24 +433,30 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 **KLS Gogte Institute of Technology, Belagavi**  
 Visvesvaraya Technological University (VTU)
 
-![Duration](https://img.shields.io/badge/Academic_Year-2023--2027-2563EB?style=for-the-badge&logo=googlecalendar&logoColor=white)
-![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-16A34A?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Duration](https://img.shields.io/badge/Academic_Year-2023--2027-6366F1?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-059669?style=for-the-badge&logo=googlescholar&logoColor=white)
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== CERTIFICATIONS ==================== -->
 
 ## 🏅 Certifications & Professional Learning
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Professional_Certifications-06-6366F1?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Professional Certifications" />
+</p>
+
 <table>
   <tr>
     <td align="center" width="50%">
       <h3>💻 Data Structures & Algorithms</h3>
-      <img src="https://img.shields.io/badge/Apna_College-FF6B00?style=for-the-badge" alt="Apna College" />
+      <img src="https://img.shields.io/badge/Apna_College-F97316?style=for-the-badge" alt="Apna College" />
       <br><br>
       <b>Data Structures & Algorithms in Java</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
+      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
       <h3>🗄️ Database Programming</h3>
@@ -421,48 +464,50 @@ Visvesvaraya Technological University (VTU)
       <br><br>
       <b>Advanced SQL</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
+      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <h3>🖥️ Human Computer Interaction</h3>
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Human Computer Interaction</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
+      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
       <h3>☁️ Cloud Computing</h3>
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Cloud Computing</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2025-334155?style=flat-square" alt="2025" />
+      <img src="https://img.shields.io/badge/Year-2025-818CF8?style=flat-square" alt="2025" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <h3>🌱 Sustainable Technology</h3>
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
+      <img src="https://img.shields.io/badge/NPTEL-DB2777?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Sustainable Transportation Systems</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
+      <img src="https://img.shields.io/badge/Year-2026-818CF8?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
       <h3>🐍 Python Programming</h3>
-      <img src="https://img.shields.io/badge/Code_With_Harry-7C3AED?style=for-the-badge" alt="Code With Harry" />
+      <img src="https://img.shields.io/badge/Code_With_Harry-8B5CF6?style=for-the-badge" alt="Code With Harry" />
       <br><br>
       <b>Python Bootcamp</b>
       <br><br>
-      <img src="https://img.shields.io/badge/Year-2025-334155?style=flat-square" alt="2025" />
+      <img src="https://img.shields.io/badge/Year-2025-818CF8?style=flat-square" alt="2025" />
     </td>
   </tr>
 </table>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== COMMUNITY ==================== -->
 
@@ -473,9 +518,11 @@ Visvesvaraya Technological University (VTU)
 **KLS Gogte Institute of Technology, Belagavi**
 
 ![UiPath](https://img.shields.io/badge/UiPath-RPA_Community-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
-![Duration](https://img.shields.io/badge/Nov_2023--Present-334155?style=for-the-badge)
+![Duration](https://img.shields.io/badge/Nov_2023--Present-6366F1?style=for-the-badge)
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 
@@ -483,29 +530,31 @@ Visvesvaraya Technological University (VTU)
 
 <p align="center">
   <a href="https://github.com/Priyam-Patil">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Priyam-Patil&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Statistics" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Priyam-Patil&show_icons=true&hide_rank=true&bg_color=F5F7FF&title_color=6366F1&text_color=334155&icon_color=818CF8&border_color=C7D2FE&border_radius=15" alt="GitHub Statistics" />
   </a>
   <a href="https://github.com/Priyam-Patil">
-    <img width="48%" src="https://streak-stats.demolab.com?user=Priyam-Patil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img width="48%" src="https://streak-stats.demolab.com?user=Priyam-Patil&background=F5F7FF&border=C7D2FE&stroke=C7D2FE&ring=818CF8&fire=A78BFA&currStreakNum=334155&sideNums=334155&currStreakLabel=6366F1&sideLabels=6366F1&dates=64748B&border_radius=15" alt="GitHub Streak" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyam-Patil&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Repository Languages" />
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyam-Patil&layout=compact&bg_color=F5F7FF&title_color=6366F1&text_color=334155&border_color=C7D2FE&border_radius=15&langs_count=6" alt="Repository Languages" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Priyam-Patil">
-    <img src="https://img.shields.io/badge/View_Contribution_Activity-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Contribution Activity" />
+    <img src="https://img.shields.io/badge/View_Contribution_Activity-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Activity" />
   </a>
   <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/Explore_Repositories-818CF8?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
   </a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== CONNECT ==================== -->
 
@@ -521,14 +570,16 @@ I'm open to professional opportunities, meaningful collaborations, and connectin
     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by Email" />
   </a>
   <a href="https://github.com/Priyam-Patil">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
   <a href="https://leetcode.com/u/pmLeetX03/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
   </a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:818CF8,100:A78BFA&height=3&section=header" alt="" />
+</p>
 
 <!-- ==================== FOOTER ==================== -->
 
@@ -537,5 +588,5 @@ I'm open to professional opportunities, meaningful collaborations, and connectin
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=120&section=footer" alt="Profile Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:818CF8,100:A78BFA&height=130&section=footer" alt="Profile Footer" />
 </p>
