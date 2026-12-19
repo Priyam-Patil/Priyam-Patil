@@ -1,14 +1,14 @@
 
-<!-- ==================== HEADER ==================== -->
-
-<h1 align="center">Hi 👋, I'm Priyam Patil</h1>
-
-<h3 align="center">
-  Aspiring Software Engineer • Full Stack Developer • Problem Solver
-</h3>
+<!-- ==================== PROFILE HEADER ==================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Science+%26+Engineering;Java+%7C+DSA+%7C+SQL;MERN+Stack+%26+Next.js+Development;Data+Analytics+%26+AI+Integration;Passionate+About+Building+Software" alt="Developer Introduction" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=220&section=header&text=Priyam%20Patil&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Full%20Stack%20Development&descSize=17&descAlignY=60" alt="Priyam Patil" />
+</p>
+
+<h2 align="center">👋 Welcome to My Developer Profile</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Java+%7C+DSA+%7C+SQL;Data+Analytics+Enthusiast;Turning+Ideas+into+Applications" alt="Developer Introduction" />
 </p>
 
 <p align="center">
@@ -21,22 +21,31 @@
   <a href="https://leetcode.com/u/pmLeetX03/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
+  <a href="https://github.com/Priyam-Patil?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
 </p>
 
 ---
 
+<!-- ==================== ABOUT ME ==================== -->
+
 ## 👨‍💻 About Me
 
-I'm an Information Science & Engineering student with hands-on experience in full-stack development, data analytics, and AI-powered applications. I enjoy solving problems, building practical software solutions, and continuously expanding my technical knowledge.
+I'm an Information Science & Engineering student passionate about software engineering, full-stack development, and algorithmic problem-solving. I enjoy transforming ideas into practical applications by combining modern technologies, AI integrations, and data-driven insights.
 
 - 🎓 Pursuing B.E. in Information Science & Engineering at KLS Gogte Institute of Technology.
-- 💻 Experienced in building and deploying full-stack applications using MERN and Next.js.
-- 🧩 Strong interest in Java, Data Structures & Algorithms, and SQL.
-- 📊 Hands-on experience in data analysis and interactive dashboard development.
-- 🤖 Exploring AI integrations to build intelligent applications.
-- 🚀 Open to Software Engineering and Software Development opportunities.
+- 💻 Hands-on experience in Full Stack Development and Data Analytics.
+- 🚀 Building and deploying applications using MERN and Next.js.
+- 🧩 Focused on Java, Data Structures & Algorithms, and SQL.
+- 🤖 Exploring intelligent applications through AI integration.
+- 📊 Transforming raw data into meaningful business insights.
+- 🌱 Committed to continuous learning and technical growth.
+- 🤝 Open to Software Engineering and Software Development opportunities.
 
 ---
+
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
 ## 🛠️ Technical Skills
 
@@ -62,6 +71,7 @@ I'm an Information Science & Engineering student with hands-on experience in ful
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&logo=ejs&logoColor=white)
 
 ### 🗄️ Databases & ORM
 
@@ -75,10 +85,10 @@ I'm an Information Science & Engineering student with hands-on experience in ful
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### 🔌 AI & Application Integrations
+### 🤖 AI & Application Integrations
 
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
@@ -96,106 +106,140 @@ I'm an Information Science & Engineering student with hands-on experience in ful
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
-## 💼 Professional Experience
+<!-- ==================== INTERNSHIP EXPERIENCE ==================== -->
 
-### 📊 Data Analyst Intern | Codec Technologies
+## 💼 Internship Experience
 
-![Duration](https://img.shields.io/badge/Nov_2026--Dec_2026-334155?style=flat-square)
-![Domain](https://img.shields.io/badge/Data_Analytics-2563EB?style=flat-square)
+### 📊 Data Analyst Intern — Codec Technologies
+
+![Company](https://img.shields.io/badge/Codec-Technologies-2563EB?style=flat-square)
+![Duration](https://img.shields.io/badge/Nov_2026--Dec_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
 
 - Developed interactive analytics applications using Python and Streamlit.
 - Performed data cleaning, preprocessing, exploratory data analysis, and visualization.
 - Implemented sales analytics and market basket analysis workflows.
-- Built and deployed **SaleIQ** and **BasketIQ**.
+- Transformed transactional datasets into actionable business insights.
 
-### 🌐 Full Stack Development Intern | Cognifyz Technologies
+**🚀 Internship Projects**
 
-![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-334155?style=flat-square)
-![Domain](https://img.shields.io/badge/Full_Stack_Development-2563EB?style=flat-square)
+[![SaleIQ](https://img.shields.io/badge/01-SaleIQ-0284C7?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
+[![BasketIQ](https://img.shields.io/badge/02-BasketIQ-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
+
+### 🌐 Full Stack Development Intern — Cognifyz Technologies
+
+![Company](https://img.shields.io/badge/Cognifyz-Technologies-7C3AED?style=flat-square)
+![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
 
 - Developed and tested five web development projects.
 - Implemented responsive interfaces, form validation, and server-side rendering.
-- Built RESTful APIs and CRUD functionality using Node.js and Express.js.
+- Built RESTful APIs and CRUD operations using Node.js and Express.js.
 - Worked with HTML, CSS, JavaScript, Bootstrap, and EJS.
 
-### 💻 Full Stack Development Intern (MERN) | Codec Technologies
+### 💻 Full Stack Development Intern (MERN) — Codec Technologies
 
-![Duration](https://img.shields.io/badge/Sep_2026--Nov_2026-334155?style=flat-square)
-![Domain](https://img.shields.io/badge/MERN_Stack-2563EB?style=flat-square)
+![Company](https://img.shields.io/badge/Codec-Technologies-2563EB?style=flat-square)
+![Duration](https://img.shields.io/badge/Sep_2026--Nov_2026-334155?style=flat-square&logo=googlecalendar&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
 
-- Developed and deployed full-stack applications using the MERN stack.
-- Implemented REST APIs, secure authentication, and responsive interfaces.
-- Integrated AI-powered features into web applications.
-- Built **InsiderJobs** and **BlogAI** as internship projects.
+- Developed and deployed full-stack web applications using the MERN stack.
+- Implemented RESTful APIs, secure authentication, and responsive interfaces.
+- Integrated AI-powered functionality into web applications.
+- Gained practical experience in frontend development, backend architecture, database management, and deployment.
+
+**🚀 Internship Projects**
+
+[![BlogAI](https://img.shields.io/badge/01-BlogAI-9333EA?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
+[![InsiderJobs](https://img.shields.io/badge/02-InsiderJobs-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
 
 ---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
-### 💰 AI Personal Finance Tracker
+### 🌐 Full Stack Development Projects
 
-![Category](https://img.shields.io/badge/FinTech-AI_Powered-2563EB?style=flat-square)
+<!-- PROJECT 01 -->
 
-A full-stack personal finance management platform designed to simplify financial tracking, budgeting, and automated financial reporting.
+### 01. 💰 AI Personal Finance Tracker
 
-**Key Features**
+![Category](https://img.shields.io/badge/Domain-FinTech-2563EB?style=flat-square)
+![Type](https://img.shields.io/badge/Architecture-Full_Stack-7C3AED?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
-- Account, income, expense, and budget management.
+A comprehensive AI-powered personal finance management platform designed to simplify financial tracking, budgeting, and automated financial reporting.
+
+**✨ Key Features**
+
+- Account, income, expense, and transaction management.
 - AI-powered receipt scanning using Gemini AI.
-- Interactive financial dashboards and transaction tracking.
-- Automated recurring transactions, budget alerts, and monthly reports.
-- Secure authentication and user-specific financial data.
+- Interactive financial dashboards and budget tracking.
+- Automated recurring transactions and budget alert emails.
+- Monthly financial reports and secure user authentication.
 
-**Tech Stack**
+**🛠️ Technology Stack**
 
-`Next.js` `Tailwind CSS` `Prisma` `PostgreSQL` `Clerk` `Gemini AI` `Inngest` `Arcjet` `Resend`
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Inngest](https://img.shields.io/badge/Inngest-6366F1?style=flat-square)
+![Arcjet](https://img.shields.io/badge/Arcjet-181717?style=flat-square)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square)
 
-<a href="https://personal-finance-tracker-murex-phi.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-</a>
-<a href="https://github.com/Priyam-Patil/personal-finance-tracker">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
-</a>
-
----
-
-### 🎯 PrepIQ — AI Interview Marketplace
-
-![Category](https://img.shields.io/badge/EdTech-AI_Powered-7C3AED?style=flat-square)
-
-A full-stack interview preparation marketplace connecting candidates with interviewers while providing AI-assisted interview practice.
-
-**Key Features**
-
-- Mock interview scheduling and booking.
-- AI-powered interview practice.
-- Real-time video interviews.
-- Credit-based booking and Razorpay payment integration.
-- Secure authentication and user management.
-
-**Tech Stack**
-
-`Next.js` `Tailwind CSS` `Prisma` `PostgreSQL` `Clerk` `Gemini API` `Stream` `Razorpay`
-
-<a href="https://prep-iq-ai-marketplace.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-</a>
+[![Live Demo](https://img.shields.io/badge/Launch_Application-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-finance-tracker-murex-phi.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/personal-finance-tracker)
 
 ---
 
-### 💼 InsiderJobs — Full Stack Job Portal
+<!-- PROJECT 02 -->
 
-![Category](https://img.shields.io/badge/Recruitment-MERN_Stack-059669?style=flat-square)
+### 02. ✍️ BlogAI — AI Blogging Platform
 
-A MERN-based recruitment platform that connects job seekers and recruiters through a streamlined job search and hiring experience.
+![Category](https://img.shields.io/badge/Domain-Content_Creation-9333EA?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-MERN_Stack-059669?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square)
 
-**Key Features**
+A modern full-stack blogging platform that combines AI-assisted content creation with an intuitive blog publishing and management experience.
+
+**✨ Key Features**
+
+- AI-assisted blog content generation.
+- Blog creation, publishing, and content management.
+- RESTful backend architecture and database integration.
+- Responsive and user-friendly interface.
+- Full-stack application deployment.
+
+**🛠️ Technology Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![AI Integration](https://img.shields.io/badge/AI_Integration-8B5CF6?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-9333EA?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
+
+---
+
+<!-- PROJECT 03 -->
+
+### 03. 💼 InsiderJobs — Full Stack Job Portal
+
+![Category](https://img.shields.io/badge/Domain-Recruitment-059669?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-MERN_Stack-2563EB?style=flat-square)
+
+A full-stack recruitment platform connecting job seekers and recruiters through a streamlined job discovery, application, and hiring experience.
+
+**✨ Key Features**
 
 - Job discovery and application management.
 - Dedicated candidate and recruiter dashboards.
@@ -203,93 +247,126 @@ A MERN-based recruitment platform that connects job seekers and recruiters throu
 - Secure authentication using Clerk and JWT.
 - Resume and media management using Cloudinary.
 
-**Tech Stack**
+**🛠️ Technology Stack**
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Clerk` `JWT` `Cloudinary`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
-<a href="https://insiderjobs-codec-technologies.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-</a>
-
----
-
-### ✍️ BlogAI — AI Blogging Platform
-
-![Category](https://img.shields.io/badge/Content_Creation-AI_Powered-9333EA?style=flat-square)
-
-A full-stack blogging platform that combines modern web development with AI-assisted content creation and blog management.
-
-**Key Features**
-
-- AI-assisted blog content creation.
-- Blog publishing and content management.
-- Full-stack architecture using MERN.
-- Responsive user interface.
-
-**Tech Stack**
-
-`React.js` `Node.js` `Express.js` `MongoDB` `AI Integration`
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
 
 ---
 
-### 📈 SaleIQ — Sales Analytics Platform
+<!-- PROJECT 04 -->
 
-![Category](https://img.shields.io/badge/Business_Intelligence-Sales_Analytics-0284C7?style=flat-square)
+### 04. 🎯 PrepIQ — AI Interview Marketplace
 
-An interactive data analytics application that transforms raw sales data into meaningful insights for business decision-making.
+![Category](https://img.shields.io/badge/Domain-EdTech-7C3AED?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-2563EB?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Powered-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
-**Key Features**
+An AI-powered interview preparation marketplace that connects candidates with interviewers and provides intelligent interview practice experiences.
 
-- Sales data processing and exploratory data analysis.
-- Interactive dashboards and performance metrics.
+**✨ Key Features**
+
+- Mock interview scheduling and booking.
+- AI-powered interview practice using Gemini AI.
+- Real-time video interviews using Stream.
+- Credit-based booking and Razorpay payment integration.
+- Secure authentication and user management.
+
+**🛠️ Technology Stack**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat-square)
+![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
+
+---
+
+### 📊 Data Analytics Projects
+
+<!-- PROJECT 05 -->
+
+### 05. 📈 SaleIQ — Sales Analytics Platform
+
+![Category](https://img.shields.io/badge/Domain-Business_Intelligence-0284C7?style=flat-square)
+![Analytics](https://img.shields.io/badge/Analytics-Sales_Performance-0891B2?style=flat-square)
+
+An interactive sales analytics platform that transforms raw sales data into meaningful insights through analytical dashboards, performance metrics, and data visualization.
+
+**✨ Key Features**
+
+- Sales data cleaning and preprocessing.
+- Exploratory data analysis and performance evaluation.
+- Interactive dashboards and business metrics.
 - Sales trend analysis and data visualization.
-- Business insights and analytical reporting.
+- Data-driven business insights and reporting.
 
-**Tech Stack**
+**🛠️ Technology Stack**
 
-`Python` `Pandas` `Streamlit` `Data Analytics` `Data Visualization`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0284C7?style=flat-square)
+![Visualization](https://img.shields.io/badge/Data_Visualization-7C3AED?style=flat-square)
 
-<a href="https://saleiq.streamlit.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
-</a>
+[![Live Demo](https://img.shields.io/badge/Launch_Application-0284C7?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
 
 ---
 
-### 🛒 BasketIQ — Market Basket Analysis
+<!-- PROJECT 06 -->
 
-![Category](https://img.shields.io/badge/Data_Mining-Market_Basket_Analysis-0D9488?style=flat-square)
+### 06. 🛒 BasketIQ — Market Basket Analysis
 
-An interactive market basket analytics platform designed to discover product associations, frequent purchasing patterns, and actionable retail insights.
+![Category](https://img.shields.io/badge/Domain-Retail_Analytics-0D9488?style=flat-square)
+![Analytics](https://img.shields.io/badge/Analytics-Association_Rule_Mining-059669?style=flat-square)
 
-**Key Features**
+An interactive market basket analytics platform designed to discover product associations, frequent purchasing patterns, and actionable retail insights from transactional datasets.
 
-- Transactional dataset processing.
+**✨ Key Features**
+
+- Transactional dataset processing and preprocessing.
 - Frequent itemset mining and association rule generation.
 - Support, confidence, and lift analysis.
-- Interactive analytical dashboards.
-- CSV, Excel, and PDF report exports.
+- Interactive analytical dashboards and product association insights.
+- Exportable analytical reports in CSV, Excel, and PDF formats.
 
-**Tech Stack**
+**🛠️ Technology Stack**
 
-`Python` `Pandas` `Streamlit` `Association Rule Mining` `Data Analytics`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Data Mining](https://img.shields.io/badge/Data_Mining-0D9488?style=flat-square)
+![Association Rules](https://img.shields.io/badge/Association_Rules-7C3AED?style=flat-square)
 
-<a href="https://basketiq.streamlit.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
-</a>
+[![Live Demo](https://img.shields.io/badge/Launch_Application-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
 
 ---
 
 <p align="center">
   <a href="https://github.com/Priyam-Patil?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/Explore_All_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
   </a>
 </p>
 
 ---
 
+<!-- ==================== PROBLEM SOLVING ==================== -->
+
 ## 🧩 Data Structures & Algorithms
 
-Passionate about algorithmic problem-solving, logical thinking, and writing efficient Java solutions.
+Passionate about algorithmic problem-solving, logical thinking, and developing efficient solutions using Java.
 
 <p align="center">
   <a href="https://leetcode.com/u/pmLeetX03/">
@@ -298,7 +375,7 @@ Passionate about algorithmic problem-solving, logical thinking, and writing effi
   <img src="https://img.shields.io/badge/Primary_Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
-**Focus Areas**
+**🎯 Focus Areas**
 
 `Arrays` `Strings` `Linked Lists` `Stacks` `Queues` `Trees` `Graphs` `Recursion` `Dynamic Programming`
 
@@ -310,6 +387,8 @@ Passionate about algorithmic problem-solving, logical thinking, and writing effi
 
 ---
 
+<!-- ==================== EDUCATION ==================== -->
+
 ## 🎓 Education
 
 ### Bachelor of Engineering — Information Science & Engineering
@@ -317,121 +396,146 @@ Passionate about algorithmic problem-solving, logical thinking, and writing effi
 **KLS Gogte Institute of Technology, Belagavi**  
 Visvesvaraya Technological University (VTU)
 
-![Duration](https://img.shields.io/badge/2023--2027-334155?style=flat-square)
-![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-16A34A?style=flat-square)
+![Duration](https://img.shields.io/badge/Academic_Year-2023--2027-2563EB?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-16A34A?style=for-the-badge&logo=googlescholar&logoColor=white)
 
 ---
 
-## 🏅 Certifications
+<!-- ==================== CERTIFICATIONS ==================== -->
+
+## 🏅 Certifications & Professional Learning
 
 <table>
   <tr>
     <td align="center" width="50%">
+      <h3>💻 Data Structures & Algorithms</h3>
       <img src="https://img.shields.io/badge/Apna_College-FF6B00?style=for-the-badge" alt="Apna College" />
       <br><br>
       <b>Data Structures & Algorithms in Java</b>
-      <br>
-      <sub>2026</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
+      <h3>🗄️ Database Programming</h3>
       <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
       <br><br>
       <b>Advanced SQL</b>
-      <br>
-      <sub>2026</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge" alt="NPTEL" />
+      <h3>🖥️ Human Computer Interaction</h3>
+      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Human Computer Interaction</b>
-      <br>
-      <sub>2026</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge" alt="NPTEL" />
+      <h3>☁️ Cloud Computing</h3>
+      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Cloud Computing</b>
-      <br>
-      <sub>2025</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2025-334155?style=flat-square" alt="2025" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge" alt="NPTEL" />
+      <h3>🌱 Sustainable Technology</h3>
+      <img src="https://img.shields.io/badge/NPTEL-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br><br>
       <b>Sustainable Transportation Systems</b>
-      <br>
-      <sub>2026</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2026-334155?style=flat-square" alt="2026" />
     </td>
     <td align="center" width="50%">
+      <h3>🐍 Python Programming</h3>
       <img src="https://img.shields.io/badge/Code_With_Harry-7C3AED?style=for-the-badge" alt="Code With Harry" />
       <br><br>
       <b>Python Bootcamp</b>
-      <br>
-      <sub>2025</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Year-2025-334155?style=flat-square" alt="2025" />
     </td>
   </tr>
 </table>
 
 ---
 
-## 🤝 Leadership & Community
+<!-- ==================== COMMUNITY ==================== -->
+
+## 🤝 Community Involvement
 
 ### Member — UiPath RPA Club
 
 **KLS Gogte Institute of Technology, Belagavi**
 
-![Duration](https://img.shields.io/badge/Nov_2023--Present-334155?style=flat-square)
-![Community](https://img.shields.io/badge/UiPath-RPA_Community-FA4616?style=flat-square&logo=uipath&logoColor=white)
+![UiPath](https://img.shields.io/badge/UiPath-RPA_Community-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
+![Duration](https://img.shields.io/badge/Nov_2023--Present-334155?style=for-the-badge)
 
 ---
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Priyam-Patil&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=Priyam-Patil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/Priyam-Patil">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Priyam-Patil&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Statistics" />
+  </a>
+  <a href="https://github.com/Priyam-Patil">
+    <img width="48%" src="https://streak-stats.demolab.com?user=Priyam-Patil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
 </p>
 
 <p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyam-Patil&layout=compact&theme=tokyonight&hide_border=true" alt="Repository Languages" />
+  <a href="https://github.com/Priyam-Patil?tab=repositories">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyam-Patil&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Repository Languages" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Priyam-Patil#year-list-container">
-    <img src="https://img.shields.io/badge/View_Contribution_Activity-181717?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Activity" />
+  <a href="https://github.com/Priyam-Patil">
+    <img src="https://img.shields.io/badge/View_Contribution_Activity-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Contribution Activity" />
+  </a>
+  <a href="https://github.com/Priyam-Patil?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
   </a>
 </p>
 
 ---
 
-## 🌐 Connect With Me
+<!-- ==================== CONNECT ==================== -->
 
-Open to professional opportunities, meaningful collaborations, and connecting with the developer community.
+## 🌐 Let's Connect
+
+I'm open to professional opportunities, meaningful collaborations, and connecting with individuals who share a passion for technology and innovation.
 
 <p align="center">
   <a href="https://linkedin.com/in/priyam-patil-561b6b330">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:patilpriyam03@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by Email" />
   </a>
   <a href="https://github.com/Priyam-Patil">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
   <a href="https://leetcode.com/u/pmLeetX03/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
   </a>
 </p>
 
 ---
 
+<!-- ==================== FOOTER ==================== -->
+
 <p align="center">
-  <b>💻 Build with purpose. Solve with logic. Learn without limits.</b>
+  <b>💡 Driven by curiosity. Inspired by innovation. Committed to continuous growth.</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=100&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=120&section=footer" alt="Profile Footer" />
 </p>
