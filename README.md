@@ -26,14 +26,15 @@
 
 ## 👨‍💻 About Me
 
-I'm an Information Science & Engineering student passionate about software engineering, full-stack development, and algorithmic problem-solving. I enjoy building practical software solutions by combining modern technologies, AI integrations, and data-driven insights.
+I'm an Information Science & Engineering student passionate about software engineering, full-stack development, and algorithmic problem-solving. I enjoy transforming ideas into practical, intuitive, and reliable software solutions by combining modern technologies, intelligent integrations, and data-driven insights.
 
 - 🎓 Pursuing B.E. in Information Science & Engineering at KLS Gogte Institute of Technology.
 - 💻 Hands-on experience in Full Stack Development and Data Analytics.
-- 🚀 Building and deploying applications using MERN and Next.js.
+- 🚀 Building and deploying modern applications using MERN and Next.js.
 - 🧩 Focused on Java, Data Structures & Algorithms, and SQL.
 - 🤖 Exploring intelligent applications through AI integration.
 - 📊 Transforming raw data into meaningful business insights.
+- 🎨 Passionate about responsive interfaces and seamless user experiences.
 - 🌱 Committed to continuous learning and technical growth.
 - 🤝 Open to Software Engineering and Software Development opportunities.
 
@@ -55,6 +56,7 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0284C7?style=for-the-badge)
 
@@ -66,6 +68,7 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Next.js](https://img.shields.io/badge/Next.js-E2E8F0?style=for-the-badge&logo=nextdotjs&logoColor=0F172A)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ### ⚙️ Backend Development
 
@@ -101,11 +104,14 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Stream](https://img.shields.io/badge/Stream-005FFF?style=for-the-badge)
 ![Resend](https://img.shields.io/badge/Resend-E2E8F0?style=for-the-badge&logo=resend&logoColor=0F172A)
 
-### 🔧 Developer Tools & Deployment
+### 🔧 Developer Tools, Testing & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=for-the-badge&logo=vitest&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-E2E8F0?style=for-the-badge&logo=vercel&logoColor=0F172A)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -142,7 +148,7 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
 
-- Developed and tested five web development projects.
+- Completed five full-stack web development tasks.
 - Implemented responsive interfaces, form validation, and server-side rendering.
 - Built RESTful APIs and CRUD operations using Node.js and Express.js.
 - Worked with HTML, CSS, JavaScript, Bootstrap, and EJS.
@@ -174,7 +180,8 @@ I'm an Information Science & Engineering student passionate about software engin
 ## 🚀 Featured Projects
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full_Stack_Projects-04-6366F1?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Projects" />
+  <img src="https://img.shields.io/badge/Featured_Projects-09-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects" />
+  <img src="https://img.shields.io/badge/Full_Stack_Projects-04-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Projects" />
   <img src="https://img.shields.io/badge/Data_Analytics_Projects-02-0D9488?style=for-the-badge&logo=python&logoColor=white" alt="Data Analytics Projects" />
 </p>
 
@@ -369,6 +376,41 @@ An interactive market basket analytics platform designed to discover product ass
 
 [![Live Demo](https://img.shields.io/badge/Launch_Application-0D9488?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:818CF8,100:C084FC&height=4&section=header" alt="" />
+</p>
+
+<!-- PROJECT 07 -->
+
+### 07. 🏎️ DriftX — Racing Game
+
+A modern, immersive 2D endless arcade racing experience featuring five-lane racing, dynamic traffic, motion-based steering, nitro boosts, progressive difficulty, and responsive fullscreen gameplay across mobile and desktop devices.
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-EA580C?style=for-the-badge&logo=vercel&logoColor=white)](https://driftx-racing-game.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Driftx-Racing-Game)
+
+---
+
+<!-- PROJECT 08 -->
+
+### 08. ♟️ ChessIQ — Smart Chess Arena
+
+An intelligent browser-based chess platform featuring Stockfish-powered opponents, tactical puzzles, smart move recommendations, game analysis, local multiplayer, and personalized performance statistics within an elegant, responsive interface.
+
+![Deployment](https://img.shields.io/badge/Deployment-Vercel-0D9488?style=for-the-badge&logo=vercel&logoColor=white)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/ChessIQ-Smart-Chess-Arena)
+
+---
+
+<!-- PROJECT 09 -->
+
+### 09. 🎮 Tic Tac Toe — Neon Arena
+
+A modern reimagining of the classic strategy game featuring intelligent Minimax/Negamax-based AI, local multiplayer, customizable themes, smooth animations, match statistics, and interactive game replay across mobile and desktop devices.
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://tic-tac-toe-neon-arena-2iww.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Tic-Tac-Toe-Neon-Arena)
+
 ---
 
 <p align="center">
@@ -385,7 +427,7 @@ An interactive market basket analytics platform designed to discover product ass
 
 ## 🧩 Data Structures & Algorithms
 
-Passionate about algorithmic problem-solving, logical thinking, and developing efficient solutions using Java.
+Passionate about algorithmic problem-solving, logical thinking, and developing efficient solutions using Java, with a consistent focus on improving computational thinking and coding proficiency.
 
 <p align="center">
   <a href="https://leetcode.com/u/pmLeetX03/">
@@ -477,7 +519,7 @@ Visvesvaraya Technological University (VTU)
       <br>
       <img src="https://img.shields.io/badge/NPTEL-DB2777?style=flat-square&logo=googlescholar&logoColor=white" alt="NPTEL" />
       <br>
-      <sub>Human-Computer Interaction</sub>
+      <sub>Human-Centered Design</sub>
       <br>
       <img src="https://img.shields.io/badge/2026-E0E7FF?style=flat-square&logo=googlecalendar&logoColor=4338CA" alt="2026" />
     </td>
@@ -526,7 +568,7 @@ Visvesvaraya Technological University (VTU)
 
 ## 🌐 Let's Connect
 
-I'm open to professional opportunities, meaningful collaborations, and connecting with developers and technology professionals.
+I'm open to professional opportunities, meaningful collaborations, and connecting with developers and technology professionals who share a passion for building impactful software.
 
 <p align="center">
   <a href="https://linkedin.com/in/priyam-patil-561b6b330"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
