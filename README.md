@@ -146,12 +146,16 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ![Company](https://img.shields.io/badge/Cognifyz-Technologies-8B5CF6?style=flat-square)
 ![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
+![Status](https://img.shields.io/badge/Tasks-5%2F5_Completed-059669?style=flat-square)
 
-- Completed five full-stack web development tasks.
-- Implemented responsive interfaces, form validation, and server-side rendering.
-- Built RESTful APIs and CRUD operations using Node.js and Express.js.
+- Completed five practical full-stack development tasks covering frontend and backend development.
+- Implemented responsive interfaces, form validation, server-side rendering, and dynamic DOM manipulation.
+- Developed RESTful APIs and CRUD operations using Node.js and Express.js.
 - Worked with HTML, CSS, JavaScript, Bootstrap, and EJS.
+
+**🚀 Internship Projects**
+
+[![Cognifyz Internship](https://img.shields.io/badge/Explore_All_5_Internship_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Cognifyz-FullStack-Internship)
 
 ---
 
@@ -397,7 +401,7 @@ A modern, immersive 2D endless arcade racing experience featuring five-lane raci
 
 An intelligent browser-based chess platform featuring Stockfish-powered opponents, tactical puzzles, smart move recommendations, game analysis, local multiplayer, and personalized performance statistics within an elegant, responsive interface.
 
-![Deployment](https://img.shields.io/badge/Deployment-Vercel-0D9488?style=for-the-badge&logo=vercel&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Launch_Application-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://chessiq-smart-chess-arena.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/ChessIQ-Smart-Chess-Arena)
 
 ---
