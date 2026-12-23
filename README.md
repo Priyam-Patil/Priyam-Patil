@@ -169,7 +169,7 @@ I'm an Information Science & Engineering student passionate about software engin
 <p align="center">
   <img src="https://img.shields.io/badge/Featured_Projects-06-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects" />
   <img src="https://img.shields.io/badge/Full_Stack_Projects-05-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Projects" />
-  <img src="https://img.shields.io/badge/Deployed_Applications-10-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Deployed Applications" />
+  <img src="https://img.shields.io/badge/Deployed_Applications-11-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Deployed Applications" />
 </p>
 
 A selection of my featured software applications showcasing full-stack development, artificial intelligence, database management, and data analytics.
@@ -412,13 +412,18 @@ A modern reimagining of the classic strategy game featuring intelligent Minimax/
 
 ## 🎓 Final Year Project
 
-### 🤖 AutoML Pipeline — Automated Machine Learning
+### 🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability
 
-- Academic team project focused on automated machine learning workflows.
-- Automates model training, evaluation, and optimization.
-- Developed using Python, Scikit-learn, and Streamlit.
+**Collaborative final-year engineering project | 2026–2027**
 
-[![Project Repository](https://img.shields.io/badge/Project_Repository-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
+- Automates tabular classification workflows, including preprocessing, model selection, training, evaluation, and Optuna hyperparameter optimization.
+- Supports semi-supervised self-training with confidence-based pseudo-labeling, versioned models, batch predictions, data drift monitoring, and candidate retraining.
+- Built with Python, Scikit-learn, Pandas, NumPy, Optuna, Streamlit, and FastAPI, with an interactive dashboard and optional local REST API and CLI.
+
+**🌐 Deployment:** Streamlit Community Cloud
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
 
 ---
 
@@ -471,7 +476,7 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 
 ### 🎓 B.E. in Information Science & Engineering
 **KLS Gogte Institute of Technology, Belagavi**  
-VTU Belagavi
+Visvesvaraya Technological University (VTU), Belagavi
 
 ![Academic Years](https://img.shields.io/badge/Academic_Years-2023--2027-6366F1?style=for-the-badge)
 ![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-059669?style=for-the-badge)
