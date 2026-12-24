@@ -18,22 +18,24 @@
 ---
 
 <p align="center">
-  <a href="#-about-me">About</a> · <a href="#-technical-skills">Skills</a> · <a href="#-internship-experience">Experience</a> · <a href="#-project-portfolio">Projects</a> · <a href="#-education">Education</a>
+  <a href="#about">About</a> · <a href="#skills">Skills</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#education">Education</a>
 </p>
+
+<a name="about"></a>
 
 ## 👨‍💻 About Me
 
-I'm an Information Science & Engineering student passionate about software engineering, full-stack development, artificial intelligence, and algorithmic problem-solving. I enjoy transforming ideas into practical, intuitive, and reliable software applications using modern technologies and data-driven insights.
+I'm an Information Science & Engineering student building full-stack applications, AI-powered tools, and data analytics solutions. My core interests include Java, data structures and algorithms, SQL, and reliable software engineering.
 
 - 🎓 Pursuing B.E. in Information Science & Engineering at KLS Gogte Institute of Technology.
-- 💻 Hands-on experience in Full Stack Development and Data Analytics.
+- 💻 Hands-on experience in full-stack development and data analytics.
 - 🚀 Experienced in building and deploying MERN and Next.js applications.
-- 🧩 Focused on Java, Data Structures & Algorithms, and SQL.
+- 🧩 Focused on Java, data structures and algorithms, and SQL.
 - 🤖 Interested in generative AI and intelligent software applications.
 - 📊 Transforming raw data into meaningful business insights.
 - 🎨 Passionate about responsive interfaces and seamless user experiences.
 - 🌱 Committed to continuous learning and technical growth.
-- 🤝 Open to Software Engineering and Software Development opportunities.
+- 🤝 Open to software engineering and software development opportunities.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Software_Engineering-6366F1?style=for-the-badge" alt="Software Engineering" />
@@ -42,6 +44,8 @@ I'm an Information Science & Engineering student passionate about software engin
 </p>
 
 ---
+
+<a name="skills"></a>
 
 ## 🛠️ Technical Skills
 
@@ -84,7 +88,7 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Pandas](https://img.shields.io/badge/Pandas-6366F1?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🤖 AI, Agentic Systems & Application Integrations
@@ -117,6 +121,8 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ---
 
+<a name="experience"></a>
+
 ## 💼 Internship Experience
 
 ### 📊 Data Analyst Intern — Codec Technologies
@@ -137,7 +143,7 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ---
 
-### 🌐 Full Stack Development Intern — Cognifyz Technologies
+### 🌐 Full-Stack Development Intern — Cognifyz Technologies
 
 ![Company](https://img.shields.io/badge/Cognifyz-Technologies-8B5CF6?style=flat-square)
 ![Duration](https://img.shields.io/badge/Oct_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
@@ -154,7 +160,7 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ---
 
-### 💻 Full Stack Development Intern (MERN) — Codec Technologies
+### 💻 Full-Stack Development Intern (MERN) — Codec Technologies
 
 ![Company](https://img.shields.io/badge/Codec-Technologies-6366F1?style=flat-square)
 ![Duration](https://img.shields.io/badge/Sep_2026--Nov_2026-0284C7?style=flat-square&logo=googlecalendar&logoColor=white)
@@ -172,6 +178,8 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ---
 
+<a name="projects"></a>
+
 ## 🚀 Project Portfolio
 
 <p align="center">
@@ -182,20 +190,20 @@ I'm an Information Science & Engineering student passionate about software engin
 
 Explore my applications across full-stack engineering, agentic AI, machine learning, analytics, and interactive games. Each project includes direct links to its live application and source code.
 
-| # | Project | Live application | Source |
+| # | Project | Live application | Source code |
 | :-- | :-- | :-- | :-- |
-| 01 | [💰 AI Personal Finance Tracker](#project-01) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| 02 | [💼 InsiderJobs — Full Stack Job Portal](#project-02) | [Live demo](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) | [GitHub](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| 03 | [🎯 PrepIQ — AI Interview Marketplace](#project-03) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| 04 | [✍️ BlogAI — AI Blogging Platform](#project-04) | [Live demo](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) | [GitHub](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| 05 | [✨ Lumen AI — Intelligent AI Chatbot](#project-05) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) |
-| 06 | [🚗 TripMind AI — Multi-Agent Travel Planner](#project-06) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| 07 | [🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability](#project-07) | [Live demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white) | [GitHub](https://automl-workbench.streamlit.app/) |
-| 08 | [🛒 BasketIQ — Market Basket Analysis](#project-08) | [Live demo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [GitHub](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white) |
-| 09 | [📈 SaleIQ — Sales Analytics Platform](#project-09) | [Live demo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [GitHub](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white) |
-| 10 | [🏎️ DriftX — Racing Game](#project-10) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://driftx-racing-game.vercel.app/) |
-| 11 | [♟️ ChessIQ — Smart Chess Arena](#project-11) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://chessiq-smart-chess-arena.vercel.app/) |
-| 12 | [🎮 Tic Tac Toe — Neon Arena](#project-12) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://tic-tac-toe-neon-arena-2iww.vercel.app/) |
+| 01 | [💰 AI Personal Finance Tracker](#project-01) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=vercel&logoColor=white)](https://personal-finance-tracker-murex-phi.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Personal-Finance-Tracker) |
+| 02 | [💼 InsiderJobs — Full-Stack Job Portal](#project-02) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/InsiderJobs-AI-Job-Portal) |
+| 03 | [🎯 PrepIQ — AI Interview Marketplace](#project-03) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/PrepIQ-AI-Interview-Marketplace) |
+| 04 | [✍️ BlogAI — AI Blogging Platform](#project-04) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=render&logoColor=white)](https://blogai-asig.onrender.com/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BlogAI-AI-Blogging-Platform) |
+| 05 | [✨ Lumen AI — Intelligent AI Chatbot](#project-05) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=vercel&logoColor=white)](https://lumen-ai-chatbot-zeta.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Lumen-AI-Chatbot) |
+| 06 | [🚗 TripMind AI — Multi-Agent Travel Planner](#project-06) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=vercel&logoColor=white)](https://tripmind-ai-nine.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/multi-agent-travel-planner) |
+| 07 | [🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability](#project-07) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline) |
+| 08 | [🛒 BasketIQ — Market Basket Analysis](#project-08) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BasketIQ-Market-Basket-Analytics) |
+| 09 | [📈 SaleIQ — Sales Analytics Platform](#project-09) | [![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=flat-square&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/SaleIQ-Sales-Analytics) |
+| 10 | [🏎️ DriftX — Racing Game](#project-10) | [![Play Game](https://img.shields.io/badge/Play_Game-047857?style=flat-square&logo=vercel&logoColor=white)](https://driftx-racing-game.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/DriftX-Racing-Game) |
+| 11 | [♟️ ChessIQ — Smart Chess Arena](#project-11) | [![Play Game](https://img.shields.io/badge/Play_Game-047857?style=flat-square&logo=vercel&logoColor=white)](https://chessiq-smart-chess-arena.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/ChessIQ-Smart-Chess-Arena) |
+| 12 | [🎮 Tic Tac Toe — Neon Arena](#project-12) | [![Play Game](https://img.shields.io/badge/Play_Game-047857?style=flat-square&logo=vercel&logoColor=white)](https://tic-tac-toe-neon-arena-2iww.vercel.app/) | [![GitHub](https://img.shields.io/badge/GitHub-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Tic-Tac-Toe-Neon-Arena) |
 
 ---
 
@@ -225,16 +233,16 @@ A comprehensive AI-powered personal finance management platform designed to simp
 ![Arcjet](https://img.shields.io/badge/Arcjet-64748B?style=flat-square)
 ![Resend](https://img.shields.io/badge/Resend-7C3AED?style=flat-square&logo=resend&logoColor=white)
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-finance-tracker-murex-phi.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AI-Personal-Finance-Tracker)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-finance-tracker-murex-phi.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Personal-Finance-Tracker)
 
 ---
 
 <a name="project-02"></a>
 
-### 02. 💼 InsiderJobs — Full Stack Job Portal
+### 02. 💼 InsiderJobs — Full-Stack Job Portal
 
 A full-stack recruitment platform connecting job seekers and recruiters through a streamlined job discovery, application, and hiring experience.
 
@@ -256,10 +264,10 @@ A full-stack recruitment platform connecting job seekers and recruiters through 
 ![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/InsiderJobs-AI-Job-Portal)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/InsiderJobs-AI-Job-Portal)
 
 ---
 
@@ -288,10 +296,10 @@ An AI-powered interview preparation marketplace that connects candidates with in
 ![Stream](https://img.shields.io/badge/Stream-005FFF?style=flat-square)
 ![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=flat-square&logo=razorpay&logoColor=white)
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/PrepIQ-AI-Interview-Marketplace)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://prep-iq-ai-marketplace.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/PrepIQ-AI-Interview-Marketplace)
 
 ---
 
@@ -317,10 +325,10 @@ A modern full-stack blogging platform combining AI-assisted content creation wit
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![AI Integration](https://img.shields.io/badge/AI_Integration-8B5CF6?style=flat-square)
 
-**🌐 Deployment:** Render
+**Deployment:** Render
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BlogAI-Blogging-Platform)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=render&logoColor=white)](https://blogai-asig.onrender.com/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BlogAI-AI-Blogging-Platform)
 
 ---
 
@@ -350,10 +358,10 @@ A full-stack multimodal AI chatbot powered by Google Gemini, delivering intellig
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=flat-square&logo=vitest&logoColor=white)
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://lumen-ai-chatbot-zeta.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Lumen-AI-Chatbot)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://lumen-ai-chatbot-zeta.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Lumen-AI-Chatbot)
 
 ---
 
@@ -382,10 +390,10 @@ An open-source full-stack AI travel planning platform combining specialized agen
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![jsPDF](https://img.shields.io/badge/jsPDF-6366F1?style=flat-square)
 
-**🌐 Deployment:** Vercel (frontend) · Render (API)
+**Deployment:** Vercel (frontend) · Render (API)
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://tripmind-ai-nine.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/multi-agent-travel-planner)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://tripmind-ai-nine.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/multi-agent-travel-planner)
 [![API Docs](https://img.shields.io/badge/API_Docs-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://tripmind-api-2st1.onrender.com/docs)
 
 ---
@@ -400,16 +408,16 @@ An open-source full-stack AI travel planning platform combining specialized agen
 
 - Automates tabular classification workflows, including preprocessing, model selection, training, evaluation, and Optuna hyperparameter optimization.
 - Supports semi-supervised self-training with confidence-based pseudo-labeling, versioned models, batch predictions, data drift monitoring, and candidate retraining.
-- Built with Python, Scikit-learn, Pandas, NumPy, Optuna, Streamlit, and FastAPI, with an interactive dashboard and optional local REST API and CLI.
+- Built with Python, scikit-learn, Pandas, NumPy, Optuna, Streamlit, and FastAPI, with an interactive dashboard and optional local REST API and CLI.
 
 **🛠️ Technology Stack**
 
-`Python` · `Scikit-learn` · `Pandas` · `NumPy` · `Optuna` · `Streamlit` · `FastAPI`
+`Python` · `scikit-learn` · `Pandas` · `NumPy` · `Optuna` · `Streamlit` · `FastAPI`
 
-**🌐 Deployment:** Streamlit Community Cloud
+**Deployment:** Streamlit Community Cloud
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
 
 ---
 
@@ -435,10 +443,10 @@ An interactive market basket analytics platform designed to discover product ass
 ![Data Mining](https://img.shields.io/badge/Data_Mining-0D9488?style=flat-square)
 ![Association Rules](https://img.shields.io/badge/Association_Rules-8B5CF6?style=flat-square)
 
-**🌐 Deployment:** Streamlit Community Cloud
+**Deployment:** Streamlit Community Cloud
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BasketIQ-Market-Basket-Analysis)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=streamlit&logoColor=white)](https://basketiq.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/BasketIQ-Market-Basket-Analytics)
 
 ---
 
@@ -463,10 +471,10 @@ An interactive sales analytics platform that transforms raw sales data into mean
 ![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0284C7?style=flat-square)
 ![Visualization](https://img.shields.io/badge/Data_Visualization-8B5CF6?style=flat-square)
 
-**🌐 Deployment:** Streamlit Community Cloud
+**Deployment:** Streamlit Community Cloud
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/SaleIQ-Sales-Analytics)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-047857?style=for-the-badge&logo=streamlit&logoColor=white)](https://saleiq.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/SaleIQ-Sales-Analytics)
 
 ---
 
@@ -474,12 +482,12 @@ An interactive sales analytics platform that transforms raw sales data into mean
 
 ### 10. 🏎️ DriftX — Racing Game
 
-A modern 2D endless arcade racing experience featuring five-lane racing, dynamic traffic, motion-based steering, nitro boosts, progressive difficulty, and responsive fullscreen gameplay across mobile and desktop devices.
+A modern 2D endless arcade racing experience featuring five-lane racing, dynamic traffic, motion-based steering, nitro boosts, progressive difficulty, and responsive full-screen gameplay across mobile and desktop devices.
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://driftx-racing-game.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Driftx-Racing-Game)
+[![Live Demo](https://img.shields.io/badge/Play_Game-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://driftx-racing-game.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/DriftX-Racing-Game)
 
 ---
 
@@ -489,10 +497,10 @@ A modern 2D endless arcade racing experience featuring five-lane racing, dynamic
 
 An intelligent browser-based chess platform featuring Stockfish-powered opponents, tactical puzzles, smart move recommendations, game analysis, local multiplayer, and personalized performance statistics within an elegant, responsive interface.
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://chessiq-smart-chess-arena.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/ChessIQ-Smart-Chess-Arena)
+[![Live Demo](https://img.shields.io/badge/Play_Game-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://chessiq-smart-chess-arena.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/ChessIQ-Smart-Chess-Arena)
 
 ---
 
@@ -502,10 +510,10 @@ An intelligent browser-based chess platform featuring Stockfish-powered opponent
 
 A modern reimagining of the classic strategy game featuring intelligent Minimax/Negamax-based AI, local multiplayer, customizable themes, smooth animations, match statistics, and interactive game replay across mobile and desktop devices.
 
-**🌐 Deployment:** Vercel
+**Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://tic-tac-toe-neon-arena-2iww.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Tic-Tac-Toe-Neon-Arena)
+[![Live Demo](https://img.shields.io/badge/Play_Game-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://tic-tac-toe-neon-arena-2iww.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub_Source-4338CA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Tic-Tac-Toe-Neon-Arena)
 
 ---
 
@@ -554,6 +562,8 @@ Passionate about algorithmic problem-solving, logical thinking, and developing e
 
 ---
 
+<a name="education"></a>
+
 ## 🎓 Education
 
 ### 🎓 B.E. in Information Science & Engineering
@@ -563,7 +573,7 @@ Visvesvaraya Technological University (VTU), Belagavi
 ![Academic Years](https://img.shields.io/badge/Academic_Years-2023--2027-6366F1?style=for-the-badge)
 ![CGPA](https://img.shields.io/badge/CGPA-8.23%2F10-059669?style=for-the-badge)
 
-*Up to 6th Semester*
+*Through the sixth semester*
 
 ### 📘 12th / PUC — Karnataka State Board
 **KLE's G.I. Bagewadi PU College, Nippani**
