@@ -17,6 +17,10 @@
 
 ---
 
+<p align="center">
+  <a href="#-about-me">About</a> · <a href="#-technical-skills">Skills</a> · <a href="#-internship-experience">Experience</a> · <a href="#-project-portfolio">Projects</a> · <a href="#-education">Education</a>
+</p>
+
 ## 👨‍💻 About Me
 
 I'm an Information Science & Engineering student passionate about software engineering, full-stack development, artificial intelligence, and algorithmic problem-solving. I enjoy transforming ideas into practical, intuitive, and reliable software applications using modern technologies and data-driven insights.
@@ -83,7 +87,11 @@ I'm an Information Science & Engineering student passionate about software engin
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### 🤖 AI & Application Integrations
+### 🤖 AI, Agentic Systems & Application Integrations
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 
 ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
@@ -164,15 +172,34 @@ I'm an Information Science & Engineering student passionate about software engin
 
 ---
 
-## ⭐ Featured Projects
+## 🚀 Project Portfolio
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Featured_Projects-06-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects" />
-  <img src="https://img.shields.io/badge/Full_Stack_Projects-05-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Projects" />
-  <img src="https://img.shields.io/badge/Deployed_Applications-11-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Deployed Applications" />
+  <img src="https://img.shields.io/badge/Total_Projects-12-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="12 projects" />
+  <img src="https://img.shields.io/badge/Full_Stack_Applications-06-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="6 full stack applications" />
+  <img src="https://img.shields.io/badge/Deployment_Links-12-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="12 deployment links" />
 </p>
 
-A selection of my featured software applications showcasing full-stack development, artificial intelligence, database management, and data analytics.
+Explore my applications across full-stack engineering, agentic AI, machine learning, analytics, and interactive games. Each project includes direct links to its live application and source code.
+
+| # | Project | Live application | Source |
+| :-- | :-- | :-- | :-- |
+| 01 | [💰 AI Personal Finance Tracker](#project-01) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| 02 | [💼 InsiderJobs — Full Stack Job Portal](#project-02) | [Live demo](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) | [GitHub](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
+| 03 | [🎯 PrepIQ — AI Interview Marketplace](#project-03) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| 04 | [✍️ BlogAI — AI Blogging Platform](#project-04) | [Live demo](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) | [GitHub](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
+| 05 | [✨ Lumen AI — Intelligent AI Chatbot](#project-05) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white) |
+| 06 | [🚗 TripMind AI — Multi-Agent Travel Planner](#project-06) | [Live demo](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white) | [GitHub](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 07 | [🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability](#project-07) | [Live demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white) | [GitHub](https://automl-workbench.streamlit.app/) |
+| 08 | [🛒 BasketIQ — Market Basket Analysis](#project-08) | [Live demo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [GitHub](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white) |
+| 09 | [📈 SaleIQ — Sales Analytics Platform](#project-09) | [Live demo](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | [GitHub](https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white) |
+| 10 | [🏎️ DriftX — Racing Game](#project-10) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://driftx-racing-game.vercel.app/) |
+| 11 | [♟️ ChessIQ — Smart Chess Arena](#project-11) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://chessiq-smart-chess-arena.vercel.app/) |
+| 12 | [🎮 Tic Tac Toe — Neon Arena](#project-12) | [Live demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white) | [GitHub](https://tic-tac-toe-neon-arena-2iww.vercel.app/) |
+
+---
+
+<a name="project-01"></a>
 
 ### 01. 💰 AI Personal Finance Tracker
 
@@ -205,36 +232,38 @@ A comprehensive AI-powered personal finance management platform designed to simp
 
 ---
 
-### 02. ✨ Lumen AI — Intelligent AI Chatbot
+<a name="project-02"></a>
 
-A full-stack multimodal AI chatbot powered by Google Gemini, delivering intelligent conversations, real-time responses, document analysis, and image understanding through a modern conversational interface.
+### 02. 💼 InsiderJobs — Full Stack Job Portal
+
+A full-stack recruitment platform connecting job seekers and recruiters through a streamlined job discovery, application, and hiring experience.
 
 **✨ Key Features**
 
-- Real-time AI response streaming and context-aware conversations.
-- Document and image analysis supporting multiple file formats.
-- Persistent conversation history, bookmarks, and pinned chats.
-- Secure email authentication, OTP verification, and password recovery.
-- Administrative dashboard with usage monitoring and quota management.
-- Markdown conversation exports and responsive light and dark themes.
+- Job discovery and application management.
+- Dedicated candidate and recruiter dashboards.
+- Resume parsing and skill-based job matching.
+- Secure authentication using Clerk and JWT.
+- Resume and media management using Cloudinary.
 
 **🛠️ Technology Stack**
 
-![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=flat-square&logo=vitest&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-0D9488?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 **🌐 Deployment:** Vercel
 
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://lumen-ai-chatbot-zeta.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Lumen-AI-Chatbot)
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/InsiderJobs-AI-Job-Portal)
 
 ---
+
+<a name="project-03"></a>
 
 ### 03. 🎯 PrepIQ — AI Interview Marketplace
 
@@ -266,36 +295,9 @@ An AI-powered interview preparation marketplace that connects candidates with in
 
 ---
 
-### 04. 💼 InsiderJobs — Full Stack Job Portal
+<a name="project-04"></a>
 
-A full-stack recruitment platform connecting job seekers and recruiters through a streamlined job discovery, application, and hiring experience.
-
-**✨ Key Features**
-
-- Job discovery and application management.
-- Dedicated candidate and recruiter dashboards.
-- Resume parsing and skill-based job matching.
-- Secure authentication using Clerk and JWT.
-- Resume and media management using Cloudinary.
-
-**🛠️ Technology Stack**
-
-![React](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-0D9488?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-8B5CF6?style=flat-square)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-
-**🌐 Deployment:** Vercel
-
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://insiderjobs-codec-technologies.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/InsiderJobs-AI-Job-Portal)
-
----
-
-### 05. ✍️ BlogAI — AI Blogging Platform
+### 04. ✍️ BlogAI — AI Blogging Platform
 
 A modern full-stack blogging platform combining AI-assisted content creation with an intuitive blog publishing and management experience.
 
@@ -322,7 +324,98 @@ A modern full-stack blogging platform combining AI-assisted content creation wit
 
 ---
 
-### 06. 🛒 BasketIQ — Market Basket Analysis
+<a name="project-05"></a>
+
+### 05. ✨ Lumen AI — Intelligent AI Chatbot
+
+A full-stack multimodal AI chatbot powered by Google Gemini, delivering intelligent conversations, real-time responses, document analysis, and image understanding through a modern conversational interface.
+
+**✨ Key Features**
+
+- Real-time AI response streaming and context-aware conversations.
+- Document and image analysis supporting multiple file formats.
+- Persistent conversation history, bookmarks, and pinned chats.
+- Secure email authentication, OTP verification, and password recovery.
+- Administrative dashboard with usage monitoring and quota management.
+- Markdown conversation exports and responsive light and dark themes.
+
+**🛠️ Technology Stack**
+
+![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0369A1?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-729B1B?style=flat-square&logo=vitest&logoColor=white)
+
+**🌐 Deployment:** Vercel
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://lumen-ai-chatbot-zeta.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Lumen-AI-Chatbot)
+
+---
+
+<a name="project-06"></a>
+
+### 06. 🚗 TripMind AI — Multi-Agent Travel Planner
+
+An open-source full-stack AI travel planning platform combining specialized agents, geographic intelligence, and deterministic budget calculations to create personalized travel plans.
+
+**✨ Key Features**
+
+- LangGraph orchestration of specialized research, transportation, accommodation, weather, budget, itinerary, and validation agents.
+- Personalized day-by-day itineraries with individual day regeneration.
+- Dynamic budget allocations, expense tracking, currency conversion, and Budget Rescue recommendations.
+- Interactive Leaflet maps, OSRM route optimization, and Open-Meteo weather insights.
+- Account-free local trip storage and downloadable PDF travel guides.
+
+**🛠️ Technology Stack**
+
+![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![jsPDF](https://img.shields.io/badge/jsPDF-6366F1?style=flat-square)
+
+**🌐 Deployment:** Vercel (frontend) · Render (API)
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://tripmind-ai-nine.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/multi-agent-travel-planner)
+[![API Docs](https://img.shields.io/badge/API_Docs-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://tripmind-api-2st1.onrender.com/docs)
+
+---
+
+<a name="project-07"></a>
+
+### 07. 🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability
+
+**🎓 Collaborative final-year engineering project | 2026–2027**
+
+**✨ Key Features**
+
+- Automates tabular classification workflows, including preprocessing, model selection, training, evaluation, and Optuna hyperparameter optimization.
+- Supports semi-supervised self-training with confidence-based pseudo-labeling, versioned models, batch predictions, data drift monitoring, and candidate retraining.
+- Built with Python, Scikit-learn, Pandas, NumPy, Optuna, Streamlit, and FastAPI, with an interactive dashboard and optional local REST API and CLI.
+
+**🛠️ Technology Stack**
+
+`Python` · `Scikit-learn` · `Pandas` · `NumPy` · `Optuna` · `Streamlit` · `FastAPI`
+
+**🌐 Deployment:** Streamlit Community Cloud
+
+[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
+
+---
+
+<a name="project-08"></a>
+
+### 08. 🛒 BasketIQ — Market Basket Analysis
 
 An interactive market basket analytics platform designed to discover product associations, frequent purchasing patterns, and actionable retail insights from transactional datasets.
 
@@ -349,9 +442,9 @@ An interactive market basket analytics platform designed to discover product ass
 
 ---
 
-## 🚀 Additional Projects
+<a name="project-09"></a>
 
-### 07. 📈 SaleIQ — Sales Analytics Platform
+### 09. 📈 SaleIQ — Sales Analytics Platform
 
 An interactive sales analytics platform that transforms raw sales data into meaningful business insights through analytical dashboards, performance metrics, and data visualization.
 
@@ -377,7 +470,9 @@ An interactive sales analytics platform that transforms raw sales data into mean
 
 ---
 
-### 08. 🏎️ DriftX — Racing Game
+<a name="project-10"></a>
+
+### 10. 🏎️ DriftX — Racing Game
 
 A modern 2D endless arcade racing experience featuring five-lane racing, dynamic traffic, motion-based steering, nitro boosts, progressive difficulty, and responsive fullscreen gameplay across mobile and desktop devices.
 
@@ -388,7 +483,9 @@ A modern 2D endless arcade racing experience featuring five-lane racing, dynamic
 
 ---
 
-### 09. ♟️ ChessIQ — Smart Chess Arena
+<a name="project-11"></a>
+
+### 11. ♟️ ChessIQ — Smart Chess Arena
 
 An intelligent browser-based chess platform featuring Stockfish-powered opponents, tactical puzzles, smart move recommendations, game analysis, local multiplayer, and personalized performance statistics within an elegant, responsive interface.
 
@@ -399,7 +496,9 @@ An intelligent browser-based chess platform featuring Stockfish-powered opponent
 
 ---
 
-### 10. 🎮 Tic Tac Toe — Neon Arena
+<a name="project-12"></a>
+
+### 12. 🎮 Tic Tac Toe — Neon Arena
 
 A modern reimagining of the classic strategy game featuring intelligent Minimax/Negamax-based AI, local multiplayer, customizable themes, smooth animations, match statistics, and interactive game replay across mobile and desktop devices.
 
@@ -407,23 +506,6 @@ A modern reimagining of the classic strategy game featuring intelligent Minimax/
 
 [![Live Demo](https://img.shields.io/badge/Launch_Game-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://tic-tac-toe-neon-arena-2iww.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/Tic-Tac-Toe-Neon-Arena)
-
----
-
-## 🎓 Final Year Project
-
-### 🤖 AutoML Pipeline — Automated Machine Learning Pipeline with Self-Training Capability
-
-**Collaborative final-year engineering project | 2026–2027**
-
-- Automates tabular classification workflows, including preprocessing, model selection, training, evaluation, and Optuna hyperparameter optimization.
-- Supports semi-supervised self-training with confidence-based pseudo-labeling, versioned models, batch predictions, data drift monitoring, and candidate retraining.
-- Built with Python, Scikit-learn, Pandas, NumPy, Optuna, Streamlit, and FastAPI, with an interactive dashboard and optional local REST API and CLI.
-
-**🌐 Deployment:** Streamlit Community Cloud
-
-[![Live Demo](https://img.shields.io/badge/Launch_Application-059669?style=for-the-badge&logo=streamlit&logoColor=white)](https://automl-workbench.streamlit.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Priyam-Patil/AutoML-Pipeline)
 
 ---
 
